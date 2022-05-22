@@ -1,5 +1,7 @@
 # **Sprint 1 User Stories**
 
+> The checked use stories are the accepted user stories
+
 - [x] As an user, I can create new questions to add to the question bank.
   * User-Acceptance Test: Given that I am a log-in user, when I create a new question, the question will be stored in the system and I will be able to 
     view it.
