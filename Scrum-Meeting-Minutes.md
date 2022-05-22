@@ -133,7 +133,6 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
 
 - [x] Progress report from database
 
-
  **Additional:**
 
 Email from Tamlin:
@@ -148,3 +147,17 @@ I hope your projects are going well. I would like to clarify the information in 
 • Codecov/coveralls/etc. should be set up with your github repo. You will need to show that you have written unit tests for your code base and, for full marks, your coverage should be above 50%. Code regarding user interface or database operations can be ignored by the coverage tool.
 
 From moodle
+
+# **Sprint Review Meeting Minutes**
+
+ **Date:** 23 May 2022
+
+ **Time:** 13:15
+
+ **Location:** Online, Microsoft Teams
+
+ **In Attendance:**
+
+Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, James Thackeray, Gabriel Nkole, Tasneem Francisco, Que Sera Subramoney, Derrin Naidoo (Intern)
+
+ **Agenda:**
