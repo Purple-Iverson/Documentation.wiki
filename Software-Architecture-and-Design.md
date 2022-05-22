@@ -33,7 +33,7 @@ This diagram describes the components used to make the systems functionality. Th
 
 ### **Diagram: Component Diagram**
 
-![Component Diagram](https://user-images.githubusercontent.com/72755358/169698702-92cb538a-3708-4aaa-9117-f0324d49e045.png)
+![Component Diagram](https://user-images.githubusercontent.com/72755358/169698774-a8107783-e6b8-4687-b832-0d6ecfdc52b8.png)
 
 
 ## **Process View**
