@@ -29,5 +29,16 @@ This software system will be created using an agile software development method.
 
 **Type of architectural styles used:**
 
+* Model-View Controller (MVC)
+* Represential State Transfer (REST)
 
+_More information in Software Architecture and Design Page. _ 
+
+**Testing Methods Used:**
+
+Every time a new contribution is made, run unit tests on changed components, regression tests on unchanged components to make sure they still work as intended and run integration tests on the whole system.
+
+* Unit Testing
+* Integration testing 
+  * Vertical Integration Testing
  
