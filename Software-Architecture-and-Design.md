@@ -17,4 +17,4 @@ these steps defined in subclasses
 
 ## **4+1 Architectural View Model**
 
-### **Logic View **
+### **4+1 Architectural View Model**
