@@ -171,7 +171,7 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
 
  **Location:** In Person
 
- In Attendance:
+ **In Attendance:**
 
 Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, James Thackeray, Gabriel Nkole, Tasneem Francisco, Que Sera Subramoney
 
