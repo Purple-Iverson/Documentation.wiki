@@ -12,3 +12,9 @@ For the flutter architecture, we will use a Model-View-Controller (MVC) architec
 
 A design pattern method to be used for the importing of questions will be the, Template Method. The template method pattern allows for an algorithm skeleton to be defined in a superclass as a series of high-level steps, with the implementation of 
 these steps defined in subclasses
+
+# **Viewpoints**
+
+## **4+1 Architectural View Model**
+
+### **Logic View **
