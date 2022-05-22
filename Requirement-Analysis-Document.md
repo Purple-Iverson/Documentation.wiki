@@ -86,18 +86,27 @@
 - [x] As an user, I want to create essay questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
     * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
           in the database.
+    * Task: When creating an essay question, log-in to the database to check it is being stored.
+    * Task: Run required tests
+
 
 - [x] As an user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
     * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
           in the database.
+    * Task: When creating a multiple-choice question, log-in to the database to check it is being stored 
+    * Task: Run required tests
 
 - [x] As an user, I want to import questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
     * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just imported 
           stored in the database.
+    * Task: When importing a question, log-in to the database to check it is being stored 
+    * Task: Run required tests
 
 - [x] As an user, I want to create text-entry questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
     * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
           in the database.
+    * Task: When creating a text-entry question, log-in to the database to check it is being stored 
+    * Task: Run required tests
 
 # **Technical Requirements Sprint 3**
 
