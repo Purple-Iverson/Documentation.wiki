@@ -23,6 +23,7 @@ Testing method that is used it vertical integration testing, which focuses on te
 
 ### **Diagram: Class Diagram**
 
+![Class_Diagram](https://user-images.githubusercontent.com/72755358/169711759-f318d60f-ae46-45e0-b67f-15e92927f7a0.jpeg)
 
 
 ## **Development View**
