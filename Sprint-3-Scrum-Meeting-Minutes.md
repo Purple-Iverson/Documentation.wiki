@@ -163,7 +163,7 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
  **Agenda:**
 
 
-# **Sprint Retrospective Meeting Minutes **
+# **Sprint Retrospective Meeting Minutes**
 
  **Date:** 23 May 2022
 
