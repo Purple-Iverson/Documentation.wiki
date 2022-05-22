@@ -13,8 +13,50 @@ For the flutter architecture, we will use a Model-View-Controller (MVC) architec
 A design pattern method to be used for the importing of questions will be the, Template Method. The template method pattern allows for an algorithm skeleton to be defined in a superclass as a series of high-level steps, with the implementation of 
 these steps defined in subclasses
 
-# **Viewpoints**
+# **Viewpoints: 4+1 Architectural View Model**
 
-## **4+1 Architectural View Model**
+## **Logic View**
 
-### **4+1 Architectural View Model**
+### **Description**
+
+
+### **Diagram: Class Diagram**
+
+
+
+## **Development View**
+
+### **Description**
+
+
+### **Diagram: Component Diagram**
+
+
+
+## **Process View**
+
+### **Description**
+
+This activity diagram illustrates the basic interaction of the user with the system. Users will be given valid credentials with which they are expected to use to access the system by the system administrator. Only authorised users will be able to access the system. Upon login the user will be directed to the main menu. From here they can navigate to Create Question or View Question Bank, they can also log out from the main menu. Create questions allows the user to create a new question or import an existing question from an external source. View question bank will list all questions in the question bank. The user can then select a question to view more information and peer review the question using the like or dislike icons or leave a comment. Upon question selection the user can chose to export the question.
+
+### **Diagram: Activity Diagram**
+
+![Activity Diagram](https://user-images.githubusercontent.com/72755358/169690414-03ba4408-ebfb-4795-9d91-0e10b46c7dbe.jpg)
+
+## **Physical View**
+
+### **Description**
+This deployment diagram illustrates the hardware and software components of the system. Our question bank management system will be accessible via a web browser. The flutter application will be hosted on a server along with the mySQL database.
+
+### **Diagram: Deployment Diagram**
+
+![Deployment Diagram](https://user-images.githubusercontent.com/72755358/169690438-add92e10-4f70-4daa-b6d1-e1ee681e2dc6.jpg)
+
+## **Scenarios**
+
+### **Description**
+
+
+### **Diagram: Use-Case Diagram**
+![Use-case drawio](https://user-images.githubusercontent.com/72755358/169690479-5f88a453-b12e-4dd7-982f-930fe18ee7bf.png)
+
