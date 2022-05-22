@@ -32,7 +32,7 @@ This software system will be created using an agile software development method.
 * Model-View Controller (MVC)
 * Represential State Transfer (REST)
 
-_More information in Software Architecture and Design Page. _ 
+_More information in Software Architecture and Design Page._
 
 **Testing Methods Used:**
 
