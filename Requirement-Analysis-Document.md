@@ -21,6 +21,13 @@
   * Task: Create log in UI
   * Task: Create way to log in  
 
+# **Technical Requirements Sprint 1**
+
+* View hub/menu
+  * After log-in, get directed to a hub/menu with all the options (create, view, etc.)
+
+* Log-in to the system 
+  * To get access to the system, log-in to the system with username and password
 
 # **Sprint 2 User Stories**
 
