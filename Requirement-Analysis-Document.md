@@ -1,7 +1,8 @@
 # **Sprint 1 User Stories**
 
 - [x] As an user, I can create new questions to add to the question bank.
-  * User-Acceptance Test: Given that I am a log-in user, when I create a new question, the question will be stored in the system and I will be able to view it.
+  * User-Acceptance Test: Given that I am a log-in user, when I create a new question, the question will be stored in the system and I will be able to 
+    view it.
   * Task: Create new question page 
   * Task: Add link from hub/menu to create new question page
   
@@ -10,9 +11,70 @@
   * Task: Create hub/menu  
   
 - [x] As an user, I can view/access questions in the question bank.
-  * User-Acceptance Test:	Given that I am a log-in user and I am on the menu/hub page, when I open the “Questions” page, then the system shows a list of all               questions that have been created/imported into the system. 
+  * User-Acceptance Test: Given that I am a log-in user and I am on the menu/hub page, when I open the “Questions” page, then the system shows a list 
+    of all questions that have been created/imported into the system. 
    
 - [x] As an user, I want to log in with my username and password into the system to get access to the question bank system
-  * User-Acceptance Test: Given that I am logged out of the system and I am on the Sign-in page, when I enter my username and password and click the login button, then     the system will log me into the system and then shows the menu/hub page.
+  * User-Acceptance Test: Given that I am logged out of the system and I am on the Sign-in page, when I enter my username and password and click the login button, then the system will log me into the system and then shows the menu/hub page.
   * Task: Create log in UI
   * Task: Create way to log in  
+
+
+# **Sprint 2 User Stories**
+
+> The checked use stories are the accepted user stories
+
+- [x] As an user, I want to create a multiple choice question to add variety and complexity to the tests and the type of questions in the system.
+    - [x] User Acceptance Test:	Given that I am an a signed in user, when I create a new mcq question, the question will be stored in the system.
+    - [x] Task: Add create 'mcq' button to drop down menu
+    - [x] Task: Create page for multiple choice question 
+- [x] As an user, I want to create an essay question to add variety and complexity to the tests and the type of questions in the system.
+    - [x] User Acceptance Test:	Given that I am an a signed in user, when I create a new essay question, the question will be stored in the system. 
+    - [x] Task: Add create 'essay question' link to drop down menu
+    - [x] Task: Create page for essay question  
+- [x] As an user, I want to create a text entry question to add variety and complexity to the tests and the type of questions in the system.
+    - [x] User Acceptance Test:	Given that I am an a signed in user, when I create a new text-entry question, the question will be stored in the system. 
+    - [x] Task: Add create 'text entry question' link to drop down menu
+    - [x] Task: Create page for a text entry question  
+- [x] As an user, I want to import questions from documents into the question management system to avoid having to recreate questions that already exist.
+    - [x] User Acceptance Test:	Given that I am an a signed in user, when I import my question from the document, the question will be stored in the system. 
+    - [x] Task: Create QTI files
+    - [x] Task: Create page for import questions
+- [x] As an user, I want to login to the system to get access to question bank system
+    - [x] User Acceptance Test: Given that I enter a valid credentials, when I log in, the system will give me access
+    - [x] Task: Create a valid log-in user  
+- [ ] As an user, I want to peer review questions (like/dislike) on the system to ensure that the questions on the system are of high quality/standard.
+    - [ ] User Acceptance Test:	Given that I am an a signed in user, when I review a question, the review will be saved in the system. 
+    - [ ] Task: Create page for peer review
+
+- [ ] As an authorised person (staff member), I want to track my activity (sessions) on the system to monitor my interaction with the system.
+
+# **Sprint 3 User Stories**
+
+> The checked use stories are the accepted user stories
+
+- [x] As an user, I want to peer review (rate) questions that is stored in the question bank, to provide feedback on quality of questions.
+    - [x] User Acceptance Test:	Given that I am a signed in user, when I can click the like/dislike buttons, then I rated the question.
+    - [x] Task: Create buttons for rating
+
+- [x] As an user, I want to view questions that is stored in the question bank, to see the variety of questions and questions created.
+    - [x] User Acceptance Test:	Given that I am a signed in user, 
+    - [x] Task: Add create 'view' button to hub/menu
+    - [x] Task: Create list view for view question
+    
+- [x] As an user, I want to create essay questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
+    - [x] User acceptance Test: Given access to the database, when logging into the database, then will see the question that was just created stored 
+          in the database.
+
+- [x] As an user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
+    - [x] User acceptance Test: Given access to the database, when logging into the database, then will see the question that was just created stored 
+          in the database.
+
+- [x] As an user, I want to import questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
+    - [x] User acceptance Test: Given access to the database, when logging into the database, then will see the question that was just imported stored 
+          in the database.
+
+- [x] As an user, I want to create text-entry questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
+    - [x] User acceptance Test: Given access to the database, when logging into the database, then will see the question that was just created stored 
+          in the database.
+
