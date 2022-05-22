@@ -16,16 +16,6 @@ Testing method that is used it vertical integration testing, which focuses on te
 
 # **Viewpoints: 4+1 Architectural View Model**
 
-## **Logic View**
-
-### **Description**
-
-
-### **Diagram: Class Diagram**
-
-![Class_Diagram](https://user-images.githubusercontent.com/72755358/169711834-a537cbfb-8426-4f73-b69a-035359b7daee.jpeg)
-
-
 ## **Development View**
 
 ### **Description**
@@ -35,6 +25,16 @@ This diagram describes the components used to make the systems functionality. Th
 ### **Diagram: Component Diagram**
 
 ![Component Diagram](https://user-images.githubusercontent.com/72755358/169698774-a8107783-e6b8-4687-b832-0d6ecfdc52b8.png)
+
+## **Logic View**
+
+### **Description**
+The logic view is concerned with the functionality provided to the users. It will focus on decomposing of the system into a set of objects and classes. 
+In the class diagram, the DataModel is an interface, and the database provides operations in the DataModel. In the User-Interface Presentation part, the abstracts for the different types of create questions is derived from the Question Interface.
+
+### **Diagram: Class Diagram**
+
+![Class_Diagram](https://user-images.githubusercontent.com/72755358/169711834-a537cbfb-8426-4f73-b69a-035359b7daee.jpeg)
 
 
 ## **Process View**
