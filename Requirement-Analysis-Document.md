@@ -52,6 +52,17 @@
 
 - [ ] As an authorised person (staff member), I want to track my activity (sessions) on the system to monitor my interaction with the system.
 
+# **Technical Requirements Sprint 2**
+
+* Log-in to system
+  * Only a valid user that has access the system can access the system with their valid log-in credentials
+   
+* Create new question of different types
+  * Going from the Hub/menu, to create question page, user will be able to add a new question from a drop-down menu of choice (Multiple-choice question, text-entry,       essay)
+
+* Import question into the question bank
+  * Going from the Hub/menu, user will be able to import a question into the question bank using CSV’s, QTI’s, Word Document, etc.
+
 # **Sprint 3 User Stories**
 
 > The checked use stories are the accepted user stories
