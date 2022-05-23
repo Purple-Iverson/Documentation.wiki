@@ -162,6 +162,13 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
 
  **Agenda:**
 
+ * Displaying of wiki page to Derrin 
+ * Displaying of current software system
+ * Explanation to Derrin about what was done and completed 
+ * Derrin comment: 
+    *For like/dislike add a comment feature (multiple comments, like a thread)
+    * Plan for future, create a quiz for the system (keep in back of head)
+ * Meeting recording link: 
 
 # **Sprint Retrospective Meeting Minutes**
 
