@@ -37,3 +37,30 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
    * Moved tasks that were done in last sprint to done column
    * Took tasks planned for semester 2 and highlighted it for semester 2
   
+# **Sprint Review Meeting Minutes**
+
+  **Date:**  May 2022
+
+  **Time:** 13:15
+
+  **Location:** Online, Microsoft Teams
+
+  **In Attendance:**
+
+Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, James Thackeray, Gabriel Nkole, Tasneem Francisco, Que Sera Subramoney, Derrin Naidoo (Intern)
+
+  **Agenda:**
+
+# **Sprint Retrospective Meeting Minutes**
+
+  **Date:**  May 2022
+
+  **Time:** 13:15
+
+  **Location:** Online, Microsoft Teams
+
+  **In Attendance:**
+
+Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, James Thackeray, Gabriel Nkole, Tasneem Francisco, Que Sera Subramoney
+
+  **Agenda:**
