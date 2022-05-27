@@ -126,6 +126,8 @@
 
 # **Sprint 4 User Stories**
 
+> The checked use stories are the user stories that are completed
+
 - [x] As a user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
     * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
       in the database.
