@@ -83,3 +83,5 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
   * Focused on changing database 
   * Sprint was slow, but picked up and went well
   * On next sprint, focus more on code coverage tests, as we struggled with it in this sprint
+
+* **Sprint 4**
