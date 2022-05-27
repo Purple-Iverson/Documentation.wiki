@@ -20,8 +20,7 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
   * Meeting Recording link:   
     * https://witscloud-my.sharepoint.com/:v:/g/personal/a0074324_wits_ac_za/EV0IWMm3DjJNuNZr_9QieIUByo3FyybV6PWFXcAql7Wgmw
 
-
-# ** Backlog Refinement Meeting Minutes**
+# **Backlog Refinement Meeting Minutes**
 
   **Date:** 24 May 2022
 
