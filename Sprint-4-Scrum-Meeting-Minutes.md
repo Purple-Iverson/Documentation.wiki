@@ -37,21 +37,21 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
    * Moved tasks that were done in last sprint to done column
    * Took tasks planned for semester 2 and highlighted it for semester 2
 
-# Meeting 1 Minutes
+# **Meeting 1 Minutes**
 
-## **Date:** 30 May 2022
+ **Date:** 30 May 2022
 
-## **Time:** 18:00
+ **Time:** 18:00
 
-## **Location:** Online, Discord
+ **Location:** Online, Discord
 
-## **In Attendance:**
+ **In Attendance:**
 
 Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, James Thackeray, Gabriel Nkole, Tasneem Francisco, Que Sera Subramoney
 
-## **Agenda:**
+ **Agenda:**
 
-## Stand up meeting Sprint 4
+ **Stand up meeting Sprint 4**
 - [ ] Merging Gabrial's code
 - [ ] Discuss the new features that Derrin wanted implemented
 - [ ] Discuss what will be our user accepted stories 
@@ -61,7 +61,7 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
 - [ ] Merge all working code to master. Create "Development" branch, this will be used as our way of gluing 
 
 
-## Additional :
+ **Additional :**
 
 - Hows the testing going?
 - Hows the UI going?
