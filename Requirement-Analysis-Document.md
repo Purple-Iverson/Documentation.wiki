@@ -128,18 +128,6 @@
 
 > The checked user stories are the accepted user stories
 
-- [x] As a user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
-    * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
-      in the database.
-    * Task: When creating a multiple-choice question, log-in to the database to check it is being stored 
-    * Task: Run required tests
-
-- [x] As a user, I want to create text-entry questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
-    * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
-      in the database.
-    * Task: When creating a text-entry question, log-in to the database to check it is being stored 
-    * Task: Run required tests
-
 - [x] As a user, I want to comment on questions that are stored in the question bank, to be able to review the different type of questions and other users will be able to view it.
     * User Acceptance Test: Given access to the question bank management system, when logging in and click on view a question, then I will be able to 
       rate a question by commenting.  
@@ -155,6 +143,18 @@
     * User Acceptance Test: Given access to the question bank management, when in view questions, then I will be able to select questions and press 
       export/download button.
     * Task: 
+
+- [ ] As a user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
+    * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
+      in the database.
+    * Task: When creating a multiple-choice question, log-in to the database to check it is being stored 
+    * Task: Run required tests
+
+- [ ] As a user, I want to create text-entry questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
+    * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
+      in the database.
+    * Task: When creating a text-entry question, log-in to the database to check it is being stored 
+    * Task: Run required tests
 
 # **Technical Requirements Sprint 4**
 
