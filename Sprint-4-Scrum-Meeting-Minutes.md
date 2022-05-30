@@ -53,9 +53,9 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
 
  **Stand up meeting Sprint 4**
 - [ ] Merging Gabrial's code
-- [ ] Discuss the new features that Derrin wanted implemented
-- [ ] Discuss what will be our user accepted stories 
-- [ ] What do we need for sprint 4
+- [x] Discuss the new features that Derrin wanted implemented
+- [x] Discuss what will be our user accepted stories 
+- [x] What do we need for sprint 4
 - [ ] What are we behind ?
 - [ ] Derrin wants a small video to be sent to Janus (Our other client) needs to be 1min.
 - [ ] Merge all working code to master. Create "Development" branch, this will be used as our way of gluing 
