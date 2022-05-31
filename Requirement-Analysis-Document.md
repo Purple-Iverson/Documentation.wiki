@@ -158,17 +158,12 @@
 
 # **Technical Requirements Sprint 4**
 
-* Completion of mcq question
-  * A user can see the complete creation of the mcq question that was just created stored in the database
 
-* Completion of text-entry question
-  * A user can see the complete creation of the text-entry question that was just created stored in the database
-
-* Commenting for reviewing questions
+* Commenting for reviewing of questions
   * A user will be add a comment under a question
 
-* Tagging a question
+* Tagging an essay question
   * A user will be able to tag a question with a specific topic/name
 
-* Export questions
+* Export essay questions
   * A user will be able to export certain selected questions in zip file format
