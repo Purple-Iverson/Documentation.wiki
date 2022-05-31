@@ -4,4 +4,6 @@ The classes, CreateEssayQuestion, CreateMCQQuestion, CreateTextEntryQuestion, im
 
 # **Business-Logic**
 
-# **Backend (from database or systemFile)**
+# **Backend**
+
+The backend will have a database service and a data model. The database service class is where all the questions imported and created will be stored. This class will have one attribute and one operation. The data_model class will have one attribute and one operation. The database service class will implement the datamodel interface class that is in the business-logic and backend, and so we will access the data model interface via the data model class in the backend. 
