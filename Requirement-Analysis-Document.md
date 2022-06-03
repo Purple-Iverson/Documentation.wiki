@@ -128,7 +128,7 @@
 
 > The checked user stories are the accepted user stories
 
-- [x] As a user, I want to comment on questions that are stored in the question bank, to be able to review the different type of questions and other users will be able to view it.
+- [x] As a user, I want to comment on essay questions that are stored in the question bank, to be able to review the different type of questions and other users will be able to view it.
     * User Acceptance Test: Given access to the question bank management system, when logging in, then I will be able to 
       rate a question by commenting.  
     * Task:
