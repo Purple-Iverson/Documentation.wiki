@@ -68,6 +68,23 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
 - Hows the Backend going?
 - Any other information anyone needs
 
+# **Meeting 2 Minutes**
+
+ **Date:** 3 June 2022
+
+ **Time:** 19:00
+
+ **Location:** Online, Discord
+
+ **In Attendance:**
+
+Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, James Thackeray, Gabriel Nkole, Tasneem Francisco, Que Sera Subramoney
+
+**Agenda:**
+* Progress report from both teams
+   * Need to have a smaller meeting with database team
+* What still needs to be done 
+* Refactoring
   
 # **Sprint Review Meeting Minutes**
 
