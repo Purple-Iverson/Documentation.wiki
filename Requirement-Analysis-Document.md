@@ -115,14 +115,8 @@
 * Completion of essay question
   * A user can see the complete creation of the essay question that was just created stored in the database
 
-* Completion of mcq question
-  * A user can see the complete creation of the mcq question that was just created stored in the database
-
 * Completion of import question
   * A user can see the complete creation of the import question that was just created stored in the database
-
-* Completion of text-entry question
-  * A user can see the complete creation of the text-entry question that was just created stored in the database
 
 # **Sprint 4 User Stories**
 
@@ -144,6 +138,9 @@
       press export/download button.
     * Task: 
 
+- [x] As a user, I want to see the amount of likes and dislikes of a question, so that I will know how popular the question is when I want to use questions in tests and quizzes.
+    * User acceptance Test: Given access to the question bank, when I click on view questions, then next to each question I will be able to see under the like and dislike icons the numbers of likes and dislikes it has.
+
 - [ ] As a user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
     * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
       in the database.
@@ -157,7 +154,6 @@
     * Task: Run required tests
 
 # **Technical Requirements Sprint 4**
-
 
 * Commenting for reviewing of questions
   * A user will be add a comment under a question
