@@ -74,8 +74,8 @@
 
 > The checked use stories are the user stories that are completed
 
-- [x] As a user, I want to peer review (rate) questions that is stored in the question bank, to provide feedback on quality of questions.
-    * User Acceptance Test: Given that I am a signed in user, when I view the question list, then I will be able to see the number of like/dislikes 
+- [x] As a user, I want to see the peer reviews of a question that is stored in the question bank, to provide feedback on quality of questions.
+    * User Acceptance Test: Given that I am a signed in user , when I view the question list, then I will be able to see the number of like/dislikes 
       reviews.
     * Task: Create icons for rating
 
@@ -138,8 +138,8 @@
       press export/download button.
     * Task: 
 
-- [x] As a user, I want to see the amount of likes and dislikes of a question, so that I will know how reliable the question is when I want to use questions in tests and quizzes.
-    * User acceptance Test: Given access to the question bank, when I click on view questions, then next to each question I will be able to see under the like and dislike icons the numbers of likes and dislikes it has.
+- [x] As a user, I want to like or dislikes a question, so that other users will know how reliable the question is when they want to use questions in tests and quizzes.
+    * User acceptance Test: Given access to the question bank, when I click on view questions, then next to each question I will be able to click the on-tap button to like or dislike the question.
 
 - [ ] As a user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
     * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
