@@ -138,7 +138,7 @@
       press export/download button.
     * Task: 
 
-- [x] As a user, I want to see the amount of likes and dislikes of a question, so that I will know how popular the question is when I want to use questions in tests and quizzes.
+- [x] As a user, I want to see the amount of likes and dislikes of a question, so that I will know how reliable the question is when I want to use questions in tests and quizzes.
     * User acceptance Test: Given access to the question bank, when I click on view questions, then next to each question I will be able to see under the like and dislike icons the numbers of likes and dislikes it has.
 
 - [ ] As a user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
