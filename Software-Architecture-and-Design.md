@@ -24,7 +24,7 @@ This diagram describes the components used to make the systems functionality. Th
 
 ### **Diagram: Component Diagram**
 
-![Component Diagram](https://user-images.githubusercontent.com/72755358/172013088-2fffc345-0970-410f-b755-7f3c73b684d5.png)
+![Component Diagram](https://user-images.githubusercontent.com/72755358/172013149-22866299-63e4-4a63-9ef0-a08b4deb269f.png)
 
 ## **Logic View**
 
