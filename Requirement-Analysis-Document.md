@@ -126,8 +126,7 @@
     * User Acceptance Test: Given access to the question bank management system, when logging in, then I will be able to 
       rate a question by commenting.  
     * Task:
-    * Task:
-
+    
 - [x] As a user, I want to tag a question when creating essay questions, to allow for searching for a specific topic easier in the future.
     * User Acceptance Test: Given access to the question bank management system, when logging in and creating an essay question, then I will be able to 
       tag a question by **_(add action)_**
@@ -138,7 +137,7 @@
       press export/download button.
     * Task: 
 
-- [x] As a user, I want to like or dislikes a question, so that other users will know how reliable the question is when they want to use questions in tests and quizzes.
+- [x] As a user, I want to like or dislike a question, so that other users will know how reliable the question is when they want to use questions in tests and quizzes.
     * User acceptance Test: Given access to the question bank, when I click on view questions, then next to each question I will be able to click the on-tap button to like or dislike the question.
 
 - [ ] As a user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
