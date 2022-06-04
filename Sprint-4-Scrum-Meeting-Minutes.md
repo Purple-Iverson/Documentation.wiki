@@ -86,6 +86,23 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
 * What still needs to be done 
 * Refactoring
   
+# **Meeting 3 Minutes**
+
+ **Date:** 4 June 2022
+
+ **Time:** 19:00
+
+ **Location:** Online, Discord
+
+ **In Attendance:**
+
+Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, James Thackeray, Gabriel Nkole, Tasneem Francisco, Que Sera Subramoney
+
+**Agenda:**
+* Progress on working on new gluing branch 
+* Update on progress of user-stories
+
+
 # **Sprint Review Meeting Minutes**
 
   **Date:**  May 2022
