@@ -166,3 +166,6 @@
 
 * Export essay questions
   * A user will be able to export certain selected questions in zip file format
+
+* Back button
+  * A user must be able to go back to hub/menu after creating a question.
