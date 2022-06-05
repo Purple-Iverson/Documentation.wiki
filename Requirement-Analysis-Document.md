@@ -141,6 +141,9 @@
     * User acceptance Test: Given access to the question bank, when I click on view questions, then next to each question I will be able to click the on-tap button to like or dislike the question.
     * Task: (On Scrum Task Board)
 
+- [x] As a user, I want to be able to go back to the hub/menu after creating a question, so that I will be able to do other actions (such as, review or view) in the question bank system.
+    * User acceptance Test: Given access to the question bank, when I create a question, then I will see a back button that will take me back to the hub/menu.
+
 - [ ] As a user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
     * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
       in the database.
