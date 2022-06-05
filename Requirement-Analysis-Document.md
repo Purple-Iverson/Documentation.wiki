@@ -125,20 +125,21 @@
 - [x] As a user, I want to comment on essay questions that are stored in the question bank, to be able to review the different type of questions and other users will be able to view it.
     * User Acceptance Test: Given access to the question bank management system, when logging in, then I will be able to 
       rate a question by commenting.  
-    * Task:
+    * Task: (On Scrum Task Board)
     
 - [x] As a user, I want to tag a question when creating essay questions, to allow for searching for a specific topic easier in the future.
     * User Acceptance Test: Given access to the question bank management system, when logging in and creating an essay question, then I will be able to 
-      tag a question by **_(add action)_**
-    * Task:
+      tag a question by choosing already implemented tags or creating a new tag.
+    * Task: (On Scrum Task Board)
 
 - [x] As a user, I want to be able to export essay questions in zip file format from the question bank, to be able to use in other LMS platforms.
     * User Acceptance Test: Given access to the question bank management, when in view questions, then I will be able to select essay questions and 
       press export/download button.
-    * Task: 
+    * Task: (On Scrum Task Board)
 
 - [x] As a user, I want to like or dislike a question, so that other users will know how reliable the question is when they want to use questions in tests and quizzes.
     * User acceptance Test: Given access to the question bank, when I click on view questions, then next to each question I will be able to click the on-tap button to like or dislike the question.
+    * Task: (On Scrum Task Board)
 
 - [ ] As a user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
     * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
