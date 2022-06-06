@@ -123,8 +123,8 @@
 > The checked user stories are the accepted user stories
 
 - [x] As a user, I want to comment on essay questions that are stored in the question bank, to be able to review the different type of questions and other users will be able to view it.
-    * User Acceptance Test: Given access to the question bank management system, when logging in, then I will be able to 
-      rate a question by commenting.  
+    * User Acceptance Test: Given access to the question bank management system, when logging in and clicking on view questions, then I will be able to 
+      rate a question by clicking on the comment icon and commenting.  
     * Task: (On Scrum Task Board)
     
 - [x] As a user, I want to tag a question when creating essay questions, to allow for searching for a specific topic easier in the future.
@@ -142,7 +142,7 @@
     * Task: (On Scrum Task Board)
 
 - [x] As a user, I want to be able to go back to the hub/menu after creating a question, so that I will be able to do other actions (such as, review or view) in the question bank system.
-    * User acceptance Test: Given access to the question bank, when I create a question, then I will see a back button that will take me back to the hub/menu.
+    * User acceptance Test: Given access to the question bank, when I create a question, then I will see a back button that when clicked on will take me back to the hub/menu.
 
 - [ ] As a user, I want to create multiple-choice questions to be stored in the database, so that it can be used by users with access to question bank management system for test creation in the future. 
     * User acceptance Test: Given access to the database, when logging into the database, then I will see the question that was just created stored 
