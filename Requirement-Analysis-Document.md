@@ -132,7 +132,7 @@
       tag a question by choosing already implemented tags or creating a new tag.
     * Task: (On Scrum Task Board)
 
-- [x] As a user, I want to be able to export essay questions in zip file format from the question bank, to be able to use in other LMS platforms.
+- [x] As a user, I want to be able to export essay questions in XML file format from the question bank, to be able to use in other LMS platforms.
     * User Acceptance Test: Given access to the question bank management, when in view questions, then I will be able to select essay questions and 
       press export/download button.
     * Task: (On Scrum Task Board)
