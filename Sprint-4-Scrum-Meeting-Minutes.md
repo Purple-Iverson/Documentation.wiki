@@ -119,6 +119,12 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
   * Derrin happy with progress
   * Liked the polishing of the back button 
   * Happy with what we did this semester
+  * Displaying of wiki page to Derrin 
+  * Displaying of current software system
+  * Derrin comment: 
+    * Plan for next semester, create a quiz for the system (keep in back of head)
+  * Meeting recording link: 
+    * https://witscloud-my.sharepoint.com/:v:/g/personal/a0074324_wits_ac_za/EV0IWMm3DjJNuNZr_9QieIUByo3FyybV6PWFXcAql7Wgmw
 
 # **Sprint Retrospective Meeting Minutes**
 
