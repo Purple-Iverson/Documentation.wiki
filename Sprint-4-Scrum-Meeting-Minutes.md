@@ -122,7 +122,7 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
   * Displaying of wiki page to Derrin 
   * Displaying of current software system
   * Derrin comment: 
-    * Plan for next semester, create a quiz for the system (keep in back of head)
+    * Planning for next semester, create a quiz for the system (keep in back of head)
 
 # **Sprint Retrospective Meeting Minutes**
 
