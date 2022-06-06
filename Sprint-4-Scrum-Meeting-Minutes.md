@@ -105,25 +105,28 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
 
 # **Sprint Review Meeting Minutes**
 
-  **Date:**  May 2022
+  **Date:**  6 June 2022
 
-  **Time:** 13:15
+  **Time:** 8:15
 
-  **Location:** Online, Microsoft Teams
+  **Location:** Online
 
   **In Attendance:**
 
 Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, James Thackeray, Gabriel Nkole, Tasneem Francisco, Que Sera Subramoney, Derrin Naidoo (Intern)
 
   **Agenda:**
+  * Derrin happy with progress
+  * Liked the polishing of the back button 
+  * Happy with what we did this semester
 
 # **Sprint Retrospective Meeting Minutes**
 
-  **Date:**  May 2022
+  **Date:** 6 June 2022
 
-  **Time:** 13:15
+  **Time:** 9:15
 
-  **Location:** Online, Microsoft Teams
+  **Location:** Online, Discord
 
   **In Attendance:**
 
@@ -151,3 +154,7 @@ Abigail Naicker, Akshay Makhan, Harshan Pillay, Navin Philip, Seshnie Naidoo, Ja
   * On next sprint, focus more on code coverage tests, as we struggled with it in this sprint
 
 * **Sprint 4**
+  * Again slow in the beginning but progressed on
+  * In addition of adding features, did polishing of system
+  * Focused on polishing for this sprint since it is the last sprint of the semester
+  
